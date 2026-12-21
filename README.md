@@ -21,7 +21,7 @@ I work on digital chip design, from RTL and verification to physical implementat
 | [Multi-Core MESI Simulator](https://github.com/hussien-habiballah/mesi-multicore-simulator) | Cycle-accurate 4-core processor in C, 5-stage pipeline, MESI cache coherence |
 | [SIMP Assembler & Simulator](https://github.com/hussien-habiballah/simp-assembler-simulator) | RISC processor assembler + simulator in C |
 | 4-bit ALU – Virtuoso | Transistor-level ALU with Ladner–Fischer adder, DRC/LVS clean |
-| Low-Power Bitcoin Chip | Hierarchical ASIC flow in Fusion Compiler, timing & PPA |
+| [Low-Power Bitcoin Chip](https://github.com/hussien-habiballah/bitcoin-asic-physical-design) | Hierarchical ASIC flow in Fusion Compiler, timing & PPA |
 | DPLL – TSMC 28nm (Intel & TAU) | 10 GHz divider, counter and clock buffer (summary only) |
 
 ## 📫 Contact
