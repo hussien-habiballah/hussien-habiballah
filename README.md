@@ -18,7 +18,7 @@ I work on digital chip design, from RTL and verification to physical implementat
 
 | Project | Description |
 |---|---|
-| Multi-Core MESI Simulator | Cycle-accurate 4-core processor in C, 5-stage pipeline, MESI cache coherence |
+| [Multi-Core MESI Simulator](https://github.com/hussien-habiballah/mesi-multicore-simulator) | Cycle-accurate 4-core processor in C, 5-stage pipeline, MESI cache coherence |
 | SIMP Assembler & Simulator | RISC processor assembler + simulator in C |
 | UVM Verification Project | UVM testbench with scoreboard and functional coverage |
 | 4-bit ALU – Virtuoso | Transistor-level ALU with Ladner–Fischer adder, DRC/LVS clean |
